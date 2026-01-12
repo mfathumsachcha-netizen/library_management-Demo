@@ -81,6 +81,11 @@ if (!localStorage.getItem('demo_transactions')) saveTransactions(INITIAL_TRANSAC
 
 let currentRole = '';
 
+function enterLibrary() {
+    document.getElementById('intro-screen').classList.add('hidden');
+    document.getElementById('role-selection').classList.remove('hidden');
+}
+
 function selectRole(role) {
     currentRole = role;
     document.getElementById('role-selection').classList.add('hidden');
@@ -110,7 +115,12 @@ function resetAuth() {
     document.getElementById('admin-code-check').classList.add('hidden');
     document.getElementById('register-container').classList.add('hidden');
     
-    // Show role selection
+    // BACK TO INTRO OR ROLE SELECTION? 
+    // Usually a "Back" button goes to role selection if they were at login.
+    // If they want to go all the way back to specific "intro", maybe refresh?
+    // The user flow is typically Intro -> Role -> Login.
+    // So 'resetAuth' returning to Role Selection is correct.
+    
     document.getElementById('role-selection').classList.remove('hidden');
     document.getElementById('admin-code-input').value = '';
     currentRole = '';

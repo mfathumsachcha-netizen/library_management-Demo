@@ -44,10 +44,34 @@
 
         <div class="auth-container" style="max-width: 800px;">
             
-            <!-- STEP 1: Choose Role -->
-            <div id="role-selection">
+            <!-- STEP 0: Welcome Intro -->
+            <div id="intro-screen" class="intro-section">
+                <div class="intro-icon-large">🏛️</div>
+                <div class="intro-title">Welcome to Athena</div>
+                <div class="intro-subtitle">Experience the future of library management today.</div>
+                
+                <div class="intro-features">
+                    <div class="intro-feature-item">
+                        <span>📚</span>
+                        <p>Smart Catalog</p>
+                    </div>
+                    <div class="intro-feature-item">
+                        <span>⚡</span>
+                        <p>Instant Search</p>
+                    </div>
+                    <div class="intro-feature-item">
+                        <span>📊</span>
+                        <p>Live Tracking</p>
+                    </div>
+                </div>
+
+                <button class="intro-btn" onclick="enterLibrary()">Get Started</button>
+            </div>
+
+            <!-- STEP 1: Choose Role (Hidden Initially) -->
+            <div id="role-selection" class="hidden">
                 <div class="auth-header">
-                    <h2>Welcome to Athena</h2>
+                    <h2>Select Your Path</h2>
                     <p>Are you a Member or a Librarian?</p>
                 </div>
                 <div class="split-container">
